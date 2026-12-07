@@ -1,0 +1,32 @@
+=== 1. CURRENT USER & GROUPS ===
+shailjaat
+uid=1000(shailjaat) gid=1000(shailjaat) groups=1000(shailjaat),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),105(netdev)
+
+=== 2. TOP 10 PROCESSES BY MEMORY ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         272  0.0  0.4 123488 32768 ?        Ssl  19:14   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         161  0.0  0.3  44120 29836 ?        Ss   19:14   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          48  0.0  0.2  50668 17460 ?        S<s  19:14   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  24204 15472 ?        Ss   19:14   0:00 /sbin/init
+systemd+      80  0.0  0.1  22308 14488 ?        Ss   19:14   0:00 /usr/lib/systemd/systemd-resolved
+shailja+     370  0.0  0.1  22372 13720 ?        Ss   19:14   0:00 /usr/lib/systemd/systemd --user
+root          92  0.0  0.1  35224 12288 ?        Ss   19:14   0:00 /usr/lib/systemd/systemd-udevd
+root         165  0.0  0.1  18464  9540 ?        Ss   19:14   0:00 /usr/lib/systemd/systemd-logind
+shailja+    1127  0.0  0.1  17784  8048 pts/0    S+   19:32   0:00 head -n 11
+_chrony      267  0.0  0.0  20512  7844 ?        S    19:14   0:00 /usr/sbin/chronyd -n -F 1 -x
+
+=== 3. NETWORK INTERFACES ===
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.23.66.180/20 fe80::215:5dff:fe4f:cbb1/64 
+
+=== 4. WORKSPACE DIRECTORY PERMISSIONS ===
+total 32
+drwxr-xr-x 8 shailjaat shailjaat 4096 Dec  7 19:28 .
+drwxr-x--- 7 shailjaat shailjaat 4096 Dec  7 19:31 ..
+drwxr-xr-x 6 shailjaat shailjaat 4096 Dec  7 19:32 .git
+drwxr-xr-x 2 shailjaat shailjaat 4096 Dec  7 19:17 API
+drwxr-xr-x 2 shailjaat shailjaat 4096 Dec  7 19:29 Linux
+drwxr-xr-x 2 shailjaat shailjaat 4096 Dec  7 19:17 Portfolio
+-rw-r--r-- 1 shailjaat shailjaat    0 Dec  7 19:17 README.md
+drwxr-xr-x 7 shailjaat shailjaat 4096 Dec  7 19:14 Screenshots
+drwxr-xr-x 2 shailjaat shailjaat 4096 Dec  7 19:29 ShellScripts

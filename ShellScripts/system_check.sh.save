@@ -1,0 +1,27 @@
+
+#!/bin/bash
+
+echo "===== SYSTEM CHECK REPORT ====="
+
+echo "Date and Time:"
+date
+
+echo ""
+echo "Computer Name:"
+hostname
+
+echo ""
+echo "Disk Usage:"
+df -h
+
+echo ""
+echo "Memory Usage:"
+free -h
+
+echo ""
+echo "System Uptime:"
+uptime
+
+echo ""
+echo "===== REPORT COMPLETED ====="
+
